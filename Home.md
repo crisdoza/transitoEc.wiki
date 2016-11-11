@@ -23,56 +23,94 @@ create database prueba-base witg owner=postgres;
 psql - h localhost -U postgres prueba-base
 
 ```
+```python
+sudo apt-get
+``` 
 ### instalo el pip
+```python
+sudo apt-get
+``` 
 `sudo easy_intall pip`
 
 ####Con la pip instalamos las librerias de python
+```python
+sudo apt-get
+``` 
 
 Sql BASE DE DATOS
+```python
+sudo apt-get
+``` 
 https://www.dropbox.com/s/m14hbq5iavl40na/base-respaldo.sql?dl=0
 
-Crear base de datos base_transito
-
-Ingresar al directorio del sql
 Crear tablas e importar datos
-
+```python
+sudo apt-get
+``` 
 psql -U postgres -W -h localhost base_transito < base-respaldo.sql
 
 Entras a la base de datos
 psql -h localhost -U postgres base_transito
 
-
-\d Muestra tablas
-
+```python
+sudo apt-get
+``` 
+# Muestra las tablas de la db
+```python
+\d
+``` 
 
 Virtualenv
 # crear un entorno
-# Crear proyecto
+```python
+
+``` 
+
 
 ###entramos al entorno
 ###importar .sql a una base de datos
+```python
+sudo apt-get
+``` 
 psql -U postgres -W -h localhost base_transito < /home/salae/Escritorio/misentornos/DB/base-respaldo.sql 
 
+```python
+sudo apt-get
+``` 
 psql
-\password postgres #cambiamos clave de un usuario
+\password postgres 
+
+#cambiamos clave de un usuario
+```python
+sudo apt-get
+``` 
 create database base_transito with owner=cristian;
 
 ###Entrar a la base
-psql -h localhost -U postgres base_transito 
 
-###Ver tabla de una db
-\d 
+```python
+sudo apt-get
+``` 
+psql -h localhost -U postgres base_transito
+ 
 
+```python
+sudo apt-get
+``` 
+#ver datos
 select * from vehiculos;
 
 ###Dentro del entorno
-
-django-adimn startproject transito_ec
-cd transito_ec
-
+#ver datos
+```python
+sudo apt-get
+``` 
+django-admin startproject transito_ec
 
 ###Configurar el settings
-
+```python
+sudo apt-get
+``` 
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql_psycopg2',
@@ -85,6 +123,9 @@ DATABASES = {
 }
 
 ###Integracion de la base de datos a mi modelo
+```python
+sudo apt-get
+``` 
 python manage.py inspectdb > mimodelo.py
 ###crear app autos
 ###poner datos de mimodelo en autos
@@ -100,16 +141,27 @@ INSTALLED_APPS = (
     'django.contrib.staticfiles',
     'autos',
 )
-
+```python
+sudo apt-get
+``` 
 `python manage.py makemigrations autos`
 
 ###Migrar datos
+```python
+sudo apt-get
+``` 
 `manage.py migrate`
 
 ###createsuperuser
+```python
+sudo apt-get
+``` 
 `python manager.py createsuperuser`
 
 ### Corremos 
+```python
+sudo apt-get
+``` 
 `python manage.py runserver`
 
 ### Entramos al link que nos da y ponemos user y contraseña y podemos ver la base 
