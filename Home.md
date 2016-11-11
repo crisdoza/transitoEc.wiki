@@ -28,28 +28,23 @@ sudo apt-get
 ``` 
 ### instalo el pip
 ```python
-sudo apt-get
+sudo easy_intall pip
 ``` 
-`sudo easy_intall pip`
-
 ####Con la pip instalamos las librerias de python
 ```python
 sudo apt-get
 ``` 
 
-Sql BASE DE DATOS
-```python
-sudo apt-get
-``` 
-https://www.dropbox.com/s/m14hbq5iavl40na/base-respaldo.sql?dl=0
+#Sql BASE DE DATOS
 
-Crear tablas e importar datos
+[proyecto respaldo](https://www.dropbox.com/s/m14hbq5iavl40na/base-respaldo.sql?dl=0)
+
+
+#Crear tablas e importar datos
 ```python
-sudo apt-get
-``` 
 psql -U postgres -W -h localhost base_transito < base-respaldo.sql
-
-Entras a la base de datos
+``` 
+#Entras a la base de datos
 psql -h localhost -U postgres base_transito
 
 ```python
