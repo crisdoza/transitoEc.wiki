@@ -1,27 +1,28 @@
 # Comandos
 
 ### Actualizamos el sistema 
-`sudo apt-get` 
+```python
+sudo apt-get
+``` 
 
-### instalamos postgres
-`sudo apt-get install postgresql`
-
+### instalamos 
+```python
+sudo apt-get install postgresql
+``` 
 ### instalo el servidor de postgres
-
-`sudo apt-get install postgresql-server-dev-9.3`
-
+```python
+sudo apt-get install postgresql-server-dev-9.3
+``` 
 ### entro a psql
-`sudo -u postgres psql`
-
+```python
+sudo -u postgres psql
+``` 
 ### creacion de una base en postgres
-`create database prueba-base witg owner=post;`
-`psql - h localhost -U postgres prueba-base`
+```python
+create database prueba-base witg owner=postgres;
+psql - h localhost -U postgres prueba-base
 
-
-`sudo apt-get install python-dev`
-
-`sudo apt-get install python-setuptools`
-
+```
 ### instalo 
 `sudo easy_intall pip`
 
