@@ -1,20 +1,20 @@
-# Primero instalacion de librerias en python
+# Clases
 
-# Actualizamos el sistema 
+### Actualizamos el sistema 
 sudo apt-get 
 
-# instalamos postgres
+### h3 instalamos postgres
 sudo apt-get install postgresql
 
-# instalo una libreria 
+### instalo una libreria 
 
 sudo apt-get install postgresql-server-dev-9.5
 
-# entro a psql
+### entro a psql
 sudo -u postgres psql
 
-# creacion de una base en postgres
-creat database prueba-base witg owner=post;
+### creacion de una base en postgres
+create database prueba-base witg owner=post;
 
 psql - h localhost -U postgres prueba-base
 
@@ -23,7 +23,7 @@ sudo apt-get install python-dev
 
 sudo apt-get install python-setuptools
 
-instalo 
+### instalo 
 sudo easy_intall pip
 
 Con la pip instalamos las librerias
@@ -90,7 +90,7 @@ python manage.py inspectdb > mimodelo.py
 # crear app autos
 # poner datos de mimodelo en autos
 
-# agregar la app en el settings
+### agregar la app en el settings
 
 INSTALLED_APPS = (
     'django.contrib.admin',
