@@ -23,7 +23,7 @@ create database prueba-base witg owner=postgres;
 psql - h localhost -U postgres prueba-base
 
 ```
-### instalo 
+### instalo el pip
 `sudo easy_intall pip`
 
 ####Con la pip instalamos las librerias de python
