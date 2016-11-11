@@ -6,7 +6,7 @@
 ### instalamos postgres
 `sudo apt-get install postgresql`
 
-### instalo una libreria 
+### instalo el servidor de postgres
 
 `sudo apt-get install postgresql-server-dev-9.3`
 
