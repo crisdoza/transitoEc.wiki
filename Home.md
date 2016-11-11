@@ -52,58 +52,45 @@ sudo apt-get
 ```python
 \d
 ``` 
-
 Virtualenv
 # crear un entorno
 ```python
-
+virtualenv direccion nomb entorno
 ``` 
-
-
+# Activar entorno
+```python
+source bin/activate
+``` 
 ###entramos al entorno
 ###importar .sql a una base de datos
 ```python
-sudo apt-get
+psql -U postgres -W -h localhost base_transito < /home/salae/Escritorio/misentornos/DB/base-respaldo.sql
 ``` 
-psql -U postgres -W -h localhost base_transito < /home/salae/Escritorio/misentornos/DB/base-respaldo.sql 
-
 ```python
-sudo apt-get
-``` 
 psql
 \password postgres 
-
+``` 
 #cambiamos clave de un usuario
 ```python
-sudo apt-get
-``` 
 create database base_transito with owner=cristian;
-
-###Entrar a la base
-
-```python
-sudo apt-get
 ``` 
-psql -h localhost -U postgres base_transito
- 
-
+###Entrar a la base
 ```python
-sudo apt-get
+psql -h localhost -U postgres base_transito
 ``` 
 #ver datos
+```python
 select * from vehiculos;
-
+``` 
 ###Dentro del entorno
 #ver datos
 ```python
-sudo apt-get
-``` 
 django-admin startproject transito_ec
+``` 
+
 
 ###Configurar el settings
 ```python
-sudo apt-get
-``` 
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql_psycopg2',
@@ -114,17 +101,16 @@ DATABASES = {
         'PORT':'5432',
     }
 }
-
+```
 ###Integracion de la base de datos a mi modelo
 ```python
-sudo apt-get
-``` 
 python manage.py inspectdb > mimodelo.py
+``` 
 ###crear app autos
 ###poner datos de mimodelo en autos
 
 ### agregar la app en el settings
-``` [python]
+```python
 INSTALLED_APPS = (
     'django.contrib.admin',
     'django.contrib.auth',
@@ -134,27 +120,21 @@ INSTALLED_APPS = (
     'django.contrib.staticfiles',
     'autos',
 )
+```
 ```python
-sudo apt-get
+### Migrar
+python manage.py makemigrations autos
 ``` 
-`python manage.py makemigrations autos`
-
-###Migrar datos
+### Migrar datos
 ```python
-sudo apt-get
+manage.py migrate
 ``` 
-`manage.py migrate`
-
 ###createsuperuser
 ```python
-sudo apt-get
+python manager.py createsuperuser
 ``` 
-`python manager.py createsuperuser`
-
 ### Corremos 
 ```python
-sudo apt-get
+python manage.py runserver
 ``` 
-`python manage.py runserver`
-
 ### Entramos al link que nos da y ponemos user y contraseña y podemos ver la base 
