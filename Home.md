@@ -3,7 +3,7 @@
 ### Actualizamos el sistema 
 `sudo apt-get` 
 
-### h3 instalamos postgres
+### instalamos postgres
 `sudo apt-get install postgresql`
 
 ### instalo una libreria 
