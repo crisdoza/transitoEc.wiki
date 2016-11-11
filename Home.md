@@ -1,4 +1,4 @@
-# Clases
+# Comandos
 
 ### Actualizamos el sistema 
 sudo apt-get 
@@ -50,29 +50,29 @@ Virtualenv
 # crear un entorno
 # Crear proyecto
 
-# entramos al entorno
-#importar .sql a una base de datos
+###entramos al entorno
+###importar .sql a una base de datos
 psql -U postgres -W -h localhost base_transito < /home/salae/Escritorio/misentornos/DB/base-respaldo.sql 
 
 psql
 \password postgres #cambiamos clave de un usuario
 create database base_transito with owner=cristian;
 
-# entrar a la base
+###Entrar a la base
 psql -h localhost -U postgres base_transito 
 
-#ver tabla de una db
+###Ver tabla de una db
 \d 
 
 select * from vehiculos;
 
-dentro del entorno
+###Dentro del entorno
 
 django-adimn startproject transito_ec
 cd transito_ec
 
 
-# Configurar el settings
+###Configurar el settings
 
 DATABASES = {
     'default': {
@@ -85,10 +85,10 @@ DATABASES = {
     }
 }
 
-# Integracion de la base de datos a mi modelo
+###Integracion de la base de datos a mi modelo
 python manage.py inspectdb > mimodelo.py
-# crear app autos
-# poner datos de mimodelo en autos
+###crear app autos
+###poner datos de mimodelo en autos
 
 ### agregar la app en el settings
 
@@ -104,13 +104,13 @@ INSTALLED_APPS = (
 
 python manage.py makemigrations autos
 
-# migrar datos
+###Migrar datos
 manage.py migrate
 
-# createsuperuser
+###createsuperuser
 python manager.py createsuperuser 
 
-# corremos 
+### Corremos 
 python manage.py runserver
 
-#entramos al link que nos da y ponemos user y contraseña y podemos ver la base 
+### Entramos al link que nos da y ponemos user y contraseña y podemos ver la base 
