@@ -20,11 +20,9 @@ sudo -u postgres psql
 ### creacion de una base en postgres
 ```python
 create database prueba-base witg owner=postgres;
-psql - h localhost -U postgres prueba-base
-
 ```
 ```python
-sudo apt-get
+psql - h localhost -U postgres prueba-base
 ``` 
 ### instalo el pip
 ```python
