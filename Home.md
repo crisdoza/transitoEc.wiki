@@ -1,33 +1,31 @@
 # Comandos
 
 ### Actualizamos el sistema 
-sudo apt-get 
+`sudo apt-get` 
 
 ### h3 instalamos postgres
-sudo apt-get install postgresql
+`sudo apt-get install postgresql`
 
 ### instalo una libreria 
 
-sudo apt-get install postgresql-server-dev-9.5
+`sudo apt-get install postgresql-server-dev-9.3`
 
 ### entro a psql
-sudo -u postgres psql
+`sudo -u postgres psql`
 
 ### creacion de una base en postgres
-create database prueba-base witg owner=post;
+`create database prueba-base witg owner=post;`
+`psql - h localhost -U postgres prueba-base`
 
-psql - h localhost -U postgres prueba-base
 
+`sudo apt-get install python-dev`
 
-sudo apt-get install python-dev
-
-sudo apt-get install python-setuptools
+`sudo apt-get install python-setuptools`
 
 ### instalo 
-sudo easy_intall pip
+`sudo easy_intall pip`
 
-Con la pip instalamos las librerias
-
+####Con la pip instalamos las librerias de python
 
 Sql BASE DE DATOS
 https://www.dropbox.com/s/m14hbq5iavl40na/base-respaldo.sql?dl=0
@@ -91,7 +89,7 @@ python manage.py inspectdb > mimodelo.py
 ###poner datos de mimodelo en autos
 
 ### agregar la app en el settings
-
+``` [python]
 INSTALLED_APPS = (
     'django.contrib.admin',
     'django.contrib.auth',
@@ -102,15 +100,15 @@ INSTALLED_APPS = (
     'autos',
 )
 
-python manage.py makemigrations autos
+`python manage.py makemigrations autos`
 
 ###Migrar datos
-manage.py migrate
+`manage.py migrate`
 
 ###createsuperuser
-python manager.py createsuperuser 
+`python manager.py createsuperuser`
 
 ### Corremos 
-python manage.py runserver
+`python manage.py runserver`
 
 ### Entramos al link que nos da y ponemos user y contraseña y podemos ver la base 
