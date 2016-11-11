@@ -1,80 +1,72 @@
 # Comandos
-
 ### Actualizamos el sistema 
 ```python
 sudo apt-get
 ``` 
-
-### instalamos 
+### Instalamos 
 ```python
 sudo apt-get install postgresql
 ``` 
-### instalo el servidor de postgres
+### Instalo el servidor de postgres
 ```python
 sudo apt-get install postgresql-server-dev-9.3
 ``` 
-### entro a psql
+### Entrar a psql
 ```python
 sudo -u postgres psql
 ``` 
+##Creacion de db
 ### creacion de una base en postgres
 ```python
 create database prueba-base witg owner=postgres;
 ```
+###Entrar al localhost
 ```python
 psql - h localhost -U postgres prueba-base
 ``` 
 ## Instalacion de django
-```python
+###Intalacion de dev
 ```python
 sudo apt-get install python-dev
 ```
+###Instalacion de setuptools
 ```python
 sudo apt-get install python-setuptools
 ```
+###Instalacion del servidor
 ```python
 sudo apt-get install postgresql-server-dev-9.3
 ```
-```python
-``` 
 ### instalo el pip
 ```python
 sudo easy_intall pip
 ``` 
-``` 
-####Con la pip instalamos las librerias de python
-```python
-sudo apt-get
-``` 
+###Con el pip instalamos las librerias de python
 
-#Sql BASE DE DATOS
-
+###Sql BASE DE DATOS
 [proyecto respaldo](https://www.dropbox.com/s/m14hbq5iavl40na/base-respaldo.sql?dl=0)
-
-
-#Crear tablas e importar datos
+###Crear tablas e importar datos
 ```python
 psql -U postgres -W -h localhost base_transito < base-respaldo.sql
 ``` 
-#Entras a la base de datos
-psql -h localhost -U postgres base_transito
-
+###Entras a la base de datos
 ```python
-sudo apt-get
+psql -h localhost -U postgres base_transito
 ``` 
-# Muestra las tablas de la db
+### Muestra las tablas de la db
 ```python
 \d
 ``` 
 Virtualenv
-# crear un entorno
+### crear un entorno
 ```python
 virtualenv direccion nomb entorno
 ``` 
-# Activar entorno
+### Activar entorno
 ```python
 source bin/activate
 ``` 
+
 ###entramos al entorno
 ###importar .sql a una base de datos
 ```python
