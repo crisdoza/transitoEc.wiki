@@ -57,7 +57,7 @@ psql -h localhost -U postgres base_transito
 ```python
 \d
 ``` 
-Virtualenv
+##Virtualenv
 ### crear un entorno
 ```python
 virtualenv direccion nomb entorno
@@ -66,19 +66,21 @@ virtualenv direccion nomb entorno
 ```python
 source bin/activate
 ``` 
-
-###entramos al entorno
-###importar .sql a una base de datos
+### Desactivar entorno
+```python
+deactivate
+``` 
+##Entramos al entorno
+###Importar .sql a una base de datos
 ```python
 psql -U postgres -W -h localhost base_transito < /home/salae/Escritorio/misentornos/DB/base-respaldo.sql
 ``` 
 ```python
 psql
-\password postgres 
-``` 
+```
 #cambiamos clave de un usuario
 ```python
-create database base_transito with owner=cristian;
+\password postgres 
 ``` 
 ###Entrar a la base
 ```python
@@ -93,8 +95,6 @@ select * from vehiculos;
 ```python
 django-admin startproject transito_ec
 ``` 
-
-
 ###Configurar el settings
 ```python
 DATABASES = {
@@ -113,8 +113,6 @@ DATABASES = {
 python manage.py inspectdb > mimodelo.py
 ``` 
 ###crear app autos
-###poner datos de mimodelo en autos
-
 ### agregar la app en el settings
 ```python
 INSTALLED_APPS = (
@@ -135,12 +133,12 @@ python manage.py makemigrations autos
 ```python
 manage.py migrate
 ``` 
-###createsuperuser
+###crear el super usuario
 ```python
 python manager.py createsuperuser
 ``` 
-### Corremos 
+### Arrancamos el servidor 
 ```python
 python manage.py runserver
 ``` 
-### Entramos al link que nos da y ponemos user y contraseña y podemos ver la base 
+#### Entramos al link que nos da y nos identificamos para asi poder ver la db
