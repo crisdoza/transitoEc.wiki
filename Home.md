@@ -24,9 +24,23 @@ create database prueba-base witg owner=postgres;
 ```python
 psql - h localhost -U postgres prueba-base
 ``` 
+## Instalacion de django
+```python
+```python
+sudo apt-get install python-dev
+```
+```python
+sudo apt-get install python-setuptools
+```
+```python
+sudo apt-get install postgresql-server-dev-9.3
+```
+```python
+``` 
 ### instalo el pip
 ```python
 sudo easy_intall pip
+``` 
 ``` 
 ####Con la pip instalamos las librerias de python
 ```python
@@ -121,8 +135,8 @@ INSTALLED_APPS = (
     'autos',
 )
 ```
-```python
 ### Migrar
+```python
 python manage.py makemigrations autos
 ``` 
 ### Migrar datos
