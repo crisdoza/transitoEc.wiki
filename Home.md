@@ -20,7 +20,7 @@ sudo -u postgres psql
 ```python
 create database prueba-base witg owner=postgres;
 ```
-###Entrar al localhost
+###Entrar a la base
 ```python
 psql - h localhost -U postgres prueba-base
 ``` 
@@ -42,6 +42,13 @@ sudo apt-get install postgresql-server-dev-9.3
 sudo easy_intall pip
 ``` 
 ###Con el pip instalamos las librerias de python
+```python
+pip install psycopg2
+``` 
+```python
+pip install django==1.8
+``` 
+
 
 ###Sql BASE DE DATOS
 [proyecto respaldo](https://www.dropbox.com/s/m14hbq5iavl40na/base-respaldo.sql?dl=0)
@@ -82,16 +89,12 @@ psql
 ```python
 \password postgres 
 ``` 
-###Entrar a la base
-```python
-psql -h localhost -U postgres base_transito
-``` 
 #ver datos
 ```python
 select * from vehiculos;
 ``` 
 ###Dentro del entorno
-#ver datos
+#Iniciamos nuestro proyecto
 ```python
 django-admin startproject transito_ec
 ``` 
